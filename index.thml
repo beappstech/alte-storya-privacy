@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>AlteStorya — Politique de confidentialité / Privacy Policy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+        h1 { font-size: 1.5em; }
+        h2 { font-size: 1.2em; margin-top: 1.5em; }
+        hr { margin: 3em 0; }
+    </style>
+</head>
+<body>
+
+<h1>Politique de confidentialité — AlteStorya</h1>
+<p><em>Dernière mise à jour : [date]</em></p>
+
+<h2>Qui sommes-nous</h2>
+<p>AlteStorya est une application de jeu narratif développée par BeAppsTech. Contact : beappstech@gmail.com</p>
+
+<h2>Données collectées</h2>
+<p>AlteStorya ne collecte, ne stocke et ne transmet <strong>aucune donnée personnelle</strong>. L'application :</p>
+<ul>
+    <li>ne nécessite aucune création de compte ;</li>
+    <li>fonctionne entièrement hors ligne ;</li>
+    <li>ne contient aucun outil d'analyse (analytics) ;</li>
+    <li>ne partage aucune information avec des tiers.</li>
+</ul>
+<p>Les données de progression du jeu (choix effectués, état du monde) sont stockées <strong>uniquement en mémoire locale sur votre appareil</strong>, le temps de la session en cours, et ne sont ni sauvegardées de façon permanente, ni transmises à qui que ce soit à ce stade.</p>
+
+<h2>Publicité</h2>
+<p>La version actuelle d'AlteStorya ne contient aucune publicité. Si des publicités (via Google AdMob) sont intégrées dans une future version, cette politique de confidentialité sera mise à jour en conséquence avant toute publication de cette nouvelle version, pour refléter les données alors collectées par ce service tiers (identifiants publicitaires, données d'utilisation à des fins de ciblage publicitaire).</p>
+
+<h2>Permissions de l'application</h2>
+<p>AlteStorya ne demande aucune permission sensible (accès à la caméra, au microphone, aux contacts, à la localisation, etc.).</p>
+
+<h2>Public visé</h2>
+<p>[À compléter selon la classification de contenu choisie dans Google Play Console.]</p>
+
+<h2>Modifications de cette politique</h2>
+<p>Cette politique de confidentialité peut être mise à jour si les fonctionnalités de l'application évoluent (notamment lors de l'intégration future de la publicité ou d'une sauvegarde de progression). La date de dernière mise à jour est indiquée en haut de ce document.</p>
+
+<h2>Contact</h2>
+<p>Pour toute question concernant cette politique de confidentialité, vous pouvez nous contacter à : beappstech@gmail.com</p>
+
+<hr>
+
+<h1>Privacy Policy — AlteStorya</h1>
+<p><em>Last updated: [date]</em></p>
+
+<h2>Who we are</h2>
+<p>AlteStorya is a narrative game application developed by BeAppsTech. Contact: beappstech@gmail.com</p>
+
+<h2>Data collected</h2>
+<p>AlteStorya does not collect, store, or transmit any personal data. The application:</p>
+<ul>
+    <li>requires no account creation;</li>
+    <li>works entirely offline;</li>
+    <li>contains no analytics tools;</li>
+    <li>shares no information with third parties.</li>
+</ul>
+<p>Game progress data (choices made, world state) is stored <strong>only in local memory on your device</strong> for the duration of the current session, and is neither permanently saved nor transmitted to anyone at this stage.</p>
+
+<h2>Advertising</h2>
+<p>The current version of AlteStorya contains no advertising. If ads (via Google AdMob) are integrated in a future version, this privacy policy will be updated accordingly before any release of that new version, to reflect the data then collected by this third-party service (advertising identifiers, usage data for ad targeting purposes).</p>
+
+<h2>App permissions</h2>
+<p>AlteStorya requests no sensitive permissions (camera, microphone, contacts, location, etc.).</p>
+
+<h2>Intended audience</h2>
+<p>[To be completed based on the content rating chosen in Google Play Console.]</p>
+
+<h2>Changes to this policy</h2>
+<p>This privacy policy may be updated if the app's features evolve (notably with the future integration of advertising or progress saving). The last-updated date is shown at the top of this document.</p>
+
+<h2>Contact</h2>
+<p>For any questions regarding this privacy policy, you can reach us at: beappstech@gmail.com</p>
+
+</body>
+</html>
